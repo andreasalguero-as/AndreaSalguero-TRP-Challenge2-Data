@@ -1,5 +1,4 @@
-# 🏗️ DE Challenge 2: SQL & Data Modeling Practice
-**AssureSoft | TB Challenges**
+# DE Challenge 2: SQL & Data Modeling Practice
 
 > **Dataset:** TPC-H Benchmark (Scale Factor 0.1)
 > **Database:** DuckDB (in-memory, runs fully in Google Colab)
